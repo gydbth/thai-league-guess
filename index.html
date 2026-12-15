@@ -390,8 +390,8 @@ sug.addEventListener("mousedown",e=>{const li=e.target.closest("li[data-i]");if(
 document.addEventListener("click",e=>{if(!e.target.closest(".search"))closeList();});
 
 // League table snapshot (not shown as a clue; kept so update.py's build stays the same)
-const STANDINGS = {"BKU":1,"PTP":2,"BRU":3,"POR":4,"AYU":5,"UTT":6,"RAY":7,"RBM":8,"LWR":9,"SKU":10,"SUK":11,"BGP":12,"CRU":13,"CHO":14,"PTN":15,"RSL":16};
-const ROUNDS_PLAYED = 11;
+const STANDINGS = {"PTP":1,"BKU":2,"BRU":3,"POR":4,"AYU":5,"SKU":6,"BGP":7,"UTT":8,"RAY":9,"SUK":10,"RBM":11,"LWR":12,"CRU":13,"CHO":14,"PTN":15,"RSL":16};
+const ROUNDS_PLAYED = 12;
 const SEASON_START = 2026; // first calendar year of the season (set in update.py)
 const SITE_URL = "https://thai-league-guess.vercel.app";
 // Easy mode only picks regulars: played at least half of the league rounds so far
